@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Flow App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>TaskFlow</h1>
+      <p>Simple task management</p>
+    </header>
+
+    <main class="app-container">
+      <!-- ADDING TASK -->
+      <form id="task-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task..."
+          required
+        />
+
+        <button type="submit">ADD</button>
+      </form>
+
+      <!-- ADDING FILTERS  -->
+      <div class="filters">
+        <button class="all active">All</button>
+        <button class="active">Active</button>
+        <button class="completed">Completed</button>
+      </div>
+
+      <!-- CLEAR  COMPLETED -->
+      <button id="clear-completed" class="clear-btn">Clear Completed</button>
+
+      <!-- TASK  LIST -->
+      <ul id="task-list"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
