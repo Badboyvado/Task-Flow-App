@@ -1,14 +1,3 @@
-/* TASKFLOW consists of a marketing landing page and a standalone task management web app built with HTML, CSS & JS.*/
-
-/*
-APP FEATURES 
-* ADD task
-* Mark task as completed 
-* Delete a task
-* Tasks saved in browser (localstorage)
-* Mobile-first UI
-*/
-
 // DOM ELEMENTS (ConNeCtIng To HTML)
 
 const form = document.getElementById("task-form");
@@ -138,6 +127,17 @@ renderTasks();
 
 /* I BUILT A TASK MANAGEMENT  APP USING STATE DRIVEN UI,DOM manipulattion, localstorage persistence, and filter-based rendering logic*/
 
+/* TASKFLOW consists of a marketing landing page and a standalone task management web app built with HTML, CSS & JS.*/
+
+/*
+APP FEATURES 
+* ADD task
+* Mark task as completed 
+* Delete a task
+* Tasks saved in browser (localstorage)
+* Mobile-first UI
+*/
+
 /*
 how i  read this code
 think in this order everytime 
@@ -147,3 +147,5 @@ think in this order everytime
 click -> clear completed)
 4. PERSISTENCE (save to local storage)
 */
+
+
